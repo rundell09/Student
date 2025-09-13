@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up and Sign In</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="website icon" type="png" href="https://i.pinimg.com/736x/58/c4/9e/58c49e14100d24b9fedf989307b0ccaa.jpg">
+</head>
+<body>
+    <!-- Sign Up Form -->
+    <div class="container">
+        <h1>Register</h1>
+        <form action="register.php" method="post">
+            <div class="input-group">
+                <label for="fName">First Name:</label>
+                <input type="text" name="fName" id="fName" placeholder="Enter your first name" required>
+            </div>
+            <div class="input-group">
+                <label for="lName">Last Name:</label>
+                <input type="text" name="lName" id="lName" placeholder="Enter your last name" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter your password" required>
+            </div>
+            <button type="submit" name="signUp">Sign Up</button>
+        </form>
+    </div>
+
+    <!-- Sign In Form -->
+    <div class="container">
+        <h1>Sign In</h1>
+        <form action="register.php" method="post">
+            <div class="input-group">
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter your password" required>
+            </div>
+            <button type="submit" name="signIn">Sign In</button>
+        </form>
+    </div>
+</body>
+</html>

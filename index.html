@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="website icon" type="png" href="https://i.pinimg.com/736x/58/c4/9e/58c49e14100d24b9fedf989307b0ccaa.jpg">
+   
+    <title>FlightBooking|system</title>
+  </head>
+  <body>
+    
+    <div class="navbar">
+      <h1>Ready Jet Set Go</h1>
+      <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+      <div class="nav-links" id="navLinks">
+          <a class="nav-link" href="#home">Home</a>
+          <a class="nav-link" href="#about">Articles</a>
+          <a class="nav-link" href="#offers">Offers</a>
+          <a class="nav-link" href="#articles">About</a>
+          <button class="nav-button" onclick="window.location.href='loadingscreen.html'">Login</button>
+      </div>
+  </div>
+      
+      <img src="pic.jpg" alt="header" />
+    </header>
+
+    
+
+    <!-------------------------------uppp------------>
+
+
+
+    <section id="offers" class="memories">
+      <div class="section__container memories__container">
+        <div class="memories__header">
+          <h2 class="section__header">
+            Travel to make memories all around the world
+          </h2>
+        
+        </div>
+        <div class="memories__grid">
+          <div class="memories__card">
+            <span><i class="ri-calendar-2-line"></i></span>
+            <h4>Book & relax</h4>
+            <p>
+              With "Book and Relax," you can sit back, unwind, and enjoy the
+              journey while we take care of everything else.
+            </p>
+          </div>
+          <div class="memories__card">
+            <span><i class="ri-shield-check-line"></i></span>
+            <h4>Smart Checklist</h4>
+            <p>
+              Introducing Smart Checklist with us, the innovative solution
+              revolutionizing the way you travel with our airline.
+            </p>
+          </div>
+          <div class="memories__card">
+            <span><i class="ri-bookmark-2-line"></i></span>
+            <h4>Save More</h4>
+            <p>
+              From discounted ticket prices to exclusive promotions and deals,
+              we prioritize affordability without compromising on quality.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="articles" class="section__container lounge__container">
+      <div class="video-container">
+        <video autoplay loop muted controls>
+          <source src="ert.mp4" type="video/mp4">
+          Your browser does not support the video tag. Please update your browser.
+        </video>
+        
+      </div>
+      <div class="lounge__content">
+        <h2 class="section__header">Say Goodbye to Jet Lag</h2>
+        <div class="lounge__grid">
+          <div class="lounge__details">
+            <h4>Adjust Your Sleep Schedule Before Traveling</h4>
+            <p>
+              Want to feel less jet-lagged? Start adjusting your sleep schedule a few days to a week before your trip if you can! Go to bed 15-30 minutes earlier or later each night to slowly align your body clock with your destination's time. This little trick can make a big difference when you land.
+            </p>
+          </div>
+          <div class="lounge__details">
+            <h4>Stay Hydrated</h4>
+            <p>
+              Hydration is key to beating jet lag. Airplane cabins are incredibly dry, sucking the moisture right out of you. To stay energized and combat fatigue, drink plenty of water before, during, and after your flight.
+            </p>
+          </div>
+          <div class="lounge__details">
+            <h4>Eat Light and Healthy Meals</h4>
+            <p>
+              Eating out and trying local cuisines can be exciting when on vacation or traveling for work.
+            </p>
+          </div>
+          <div class="lounge__details">
+            <h4>Take Care of Mental Health</h4>
+            <p>
+              Jet lag can result in irritability, confusion, disorientation, and anxiety. Planning ahead and factoring jet lag into your itinerary can help reduce stress, so you don't lose sleep worrying about its effects.  
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    
+
+   
+
+    <section class="subscribe">
+      <div class="section__container subscribe__container">
+    
+       
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <h3>Jetlag </h3>
+          <p>
+            Where Excellence Takes Flight. With a strong commitment to customer
+            satisfaction and a passion for air travel, Flivan Airlines offers
+            exceptional service and seamless journeys.
+          </p>
+          <p>
+            From friendly smiles to state-of-the-art aircraft, we connect the
+            world, ensuring safe, comfortable, and unforgettable experiences.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>INFORMATION</h4>
+          <p>Home</p>
+          <p>About</p>
+          <p>Offers</p>
+          <p>Articles</p>
+        </div>
+        <div class="footer__col">
+          <h4>CONTACT</h4>
+          <p> readyjetsetg@gmail.com</p>
+         
+        </div>
+      </div>
+      <div class="section__container footer__bar">
+        <p>Copyright © 2025 jetlag</p>
+        <div class="socials">
+          <span><i class="ri-facebook-fill"></i></span>
+          <span><i class="ri-twitter-fill"></i></span>
+          <span><i class="ri-instagram-line"></i></span>
+          <span><i class="ri-youtube-fill"></i></span>
+        </div>
+      </div>
+    </footer>
+    <!-- Add the JavaScript file here -->
+    <script>
+      
+  document.addEventListener("DOMContentLoaded", function () {
+    const hamburger = document.querySelector(".hamburger");
+    const navLinks = document.querySelector(".nav-links");
+
+    hamburger.addEventListener("click", function () {
+      navLinks.classList.toggle("show");
+    });
+  });
+
+
+      
+      // Ensure the video plays and does not pause
+      const videoElement = document.querySelector('.video-container video');
+      if (videoElement) {
+        videoElement.addEventListener('pause', () => {
+          videoElement.play();
+        });
+      }
+    
+      // Select the link element
+      const articlesLink = document.querySelector('a.nav-link[href="#about"]');
+      if (articlesLink) {
+        // Add a click event listener
+        articlesLink.addEventListener('click', function (event) {
+          // Prevent default link behavior
+          event.preventDefault();
+    
+          // Show a popup alert
+          alert("Go to login to see more Flights");
+        });
+      }
+    
+      // Configure video attributes
+      const video = document.querySelector("video");
+      if (video) {
+        // Remove all controls dynamically
+        video.removeAttribute("controls");
+    
+        // Set autoplay, mute, and loop attributes dynamically
+        video.setAttribute("autoplay", true);
+        video.setAttribute("muted", true);
+        video.setAttribute("loop", true);
+      }
+    </script>
+    
+    
+    
+  </body>
+</html>
